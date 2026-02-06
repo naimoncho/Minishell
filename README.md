@@ -100,22 +100,6 @@ Minishell gestiona las señales de forma similar a `bash`, garantizando un compo
 
 Durante la ejecución de comandos externos, las señales se envían correctamente al proceso hijo, mientras que el proceso padre mantiene el control del shell.
 
-## 📂 Estructura del proyecto
-
-El proyecto está organizado de forma modular para facilitar la lectura, el mantenimiento y el debugging del código.  
-Cada parte del shell está separada por responsabilidades claras.
-
-minishell/
-├── includes/ # Headers y estructuras principales
-├── srcs/ # Código fuente
-│   ├── parsing/ # Tokenización y análisis del input
-│   ├── execution/ # Ejecución de comandos y pipes
-│   ├── builtins/ # Implementación de builtins
-│   ├── signals/ # Gestión de señales
-│   └── utils/ # Funciones auxiliares
-├── libft/ # Librería libft
-├── Makefile # Sistema de compilación
-
 ## 🧪 Gestión de errores
 
 Minishell gestiona de forma controlada los distintos errores que pueden producirse durante el parsing y la ejecución de comandos, manteniendo un comportamiento consistente con `bash`.

@@ -106,15 +106,15 @@ El proyecto está organizado de forma modular para facilitar la lectura, el mant
 Cada parte del shell está separada por responsabilidades claras.
 
 minishell/
-├── includes/          # Headers y estructuras principales
-├── srcs/              # Código fuente
-│   ├── parsing/       # Tokenización y análisis del input
-│   ├── execution/     # Ejecución de comandos y pipes
-│   ├── builtins/      # Implementación de builtins
-│   ├── signals/       # Gestión de señales
-│   └── utils/         # Funciones auxiliares
-├── libft/             # Librería libft
-├── Makefile           # Sistema de compilación
+├── includes/ # Headers y estructuras principales
+├── srcs/ # Código fuente
+│   ├── parsing/ # Tokenización y análisis del input
+│   ├── execution/ # Ejecución de comandos y pipes
+│   ├── builtins/ # Implementación de builtins
+│   ├── signals/ # Gestión de señales
+│   └── utils/ # Funciones auxiliares
+├── libft/ # Librería libft
+├── Makefile # Sistema de compilación
 
 ## 🧪 Gestión de errores
 
